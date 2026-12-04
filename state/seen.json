@@ -52,6 +52,14 @@
       "source": "hoyo-codes(国际服)",
       "url": "https://hoyo-codes.seria.moe"
     },
+    "7B4VU9SSYEVT": {
+      "first_seen": 1796349502,
+      "game": "崩坏：星穹铁道",
+      "region": "国际服",
+      "score": 10,
+      "source": "hoyo-codes(国际服)",
+      "url": "https://hoyo-codes.seria.moe"
+    },
     "7S4AD2X35NE3": {
       "first_seen": 1789906335,
       "game": "崩坏：星穹铁道",
@@ -572,6 +580,38 @@
       "source": "hoyo-codes(国际服)",
       "url": "https://hoyo-codes.seria.moe"
     },
+    "XBGD1204": {
+      "first_seen": 1796349502,
+      "game": "",
+      "region": "",
+      "score": 4,
+      "source": "米游社搜索(兑换码)",
+      "url": "https://www.miyoushe.com/ys/article/79884348"
+    },
+    "XBGD1204CC": {
+      "first_seen": 1796349502,
+      "game": "",
+      "region": "",
+      "score": 5,
+      "source": "米游社搜索(兑换码)",
+      "url": "https://www.miyoushe.com/ys/article/79884348"
+    },
+    "XBGD4399ICON": {
+      "first_seen": 1796349502,
+      "game": "",
+      "region": "",
+      "score": 5,
+      "source": "米游社搜索(兑换码)",
+      "url": "https://www.miyoushe.com/ys/article/79894126"
+    },
+    "XBGDHYKBFX": {
+      "first_seen": 1796349502,
+      "game": "",
+      "region": "",
+      "score": 4,
+      "source": "米游社搜索(兑换码)",
+      "url": "https://www.miyoushe.com/ys/article/79884348"
+    },
     "XEZNQE6FZSNY": {
       "first_seen": 1789930823,
       "game": "崩坏：星穹铁道",
@@ -661,11 +701,8 @@
       "url": "https://hoyo-codes.seria.moe"
     }
   },
-  "last_heartbeat": 1796251228,
+  "last_heartbeat": 1796349489,
   "push_slots": {
-    "2026-11-26": [
-      "09:00"
-    ],
     "2026-11-27": [
       "09:00"
     ],
@@ -674,12 +711,16 @@
     ],
     "2026-11-29": [
       "09:00"
+    ],
+    "2026-12-04": [
+      "09:00"
     ]
   },
   "sign_reminders": {
     "3jbyw7p8": "2026-10-30",
     "3xvbtdni": "2026-11-29",
     "mirb9xah": "2026-11-07",
+    "rcimt6ng": "2026-12-04",
     "riuf6rc3": "2026-09-18",
     "rk0lavd9": "2026-10-07",
     "tp2bliv3": "2026-10-14",
