@@ -84,6 +84,14 @@
       "source": "hoyo-codes(国际服)",
       "url": "https://hoyo-codes.seria.moe"
     },
+    "ANASTASYA": {
+      "first_seen": 1796461065,
+      "game": "原神",
+      "region": "国际服",
+      "score": 10,
+      "source": "hoyo-codes(国际服)",
+      "url": "https://hoyo-codes.seria.moe"
+    },
     "ARCHONSANSWERS": {
       "first_seen": 1794815711,
       "game": "原神",
@@ -102,6 +110,14 @@
     },
     "BALLETCOLLAB": {
       "first_seen": 1789367651,
+      "game": "原神",
+      "region": "国际服",
+      "score": 10,
+      "source": "hoyo-codes(国际服)",
+      "url": "https://hoyo-codes.seria.moe"
+    },
+    "BDDXLL2RKD9S": {
+      "first_seen": 1796461065,
       "game": "原神",
       "region": "国际服",
       "score": 10,
@@ -131,6 +147,14 @@
       "score": 10,
       "source": "hoyo-codes(国际服)",
       "url": "https://hoyo-codes.seria.moe"
+    },
+    "CRYOARCHONAFS": {
+      "first_seen": 1796461065,
+      "game": "原神",
+      "region": "国际服",
+      "score": 4,
+      "source": "米游社搜索(兑换码)",
+      "url": "https://www.miyoushe.com/ys/article/80001567"
     },
     "CTK5DRQVT48F": {
       "first_seen": 1789367651,
@@ -500,6 +524,14 @@
       "source": "hoyo-codes(国际服)",
       "url": "https://hoyo-codes.seria.moe"
     },
+    "RETURN2ZZZ": {
+      "first_seen": 1796461065,
+      "game": "绝区零",
+      "region": "国际服",
+      "score": 10,
+      "source": "hoyo-codes(国际服)",
+      "url": "https://hoyo-codes.seria.moe"
+    },
     "RT4BPNA8FBS3": {
       "first_seen": 1790771040,
       "game": "崩坏：星穹铁道",
@@ -539,6 +571,30 @@
       "score": 10,
       "source": "hoyo-codes(国际服)",
       "url": "https://hoyo-codes.seria.moe"
+    },
+    "THEHEADMAID": {
+      "first_seen": 1796461065,
+      "game": "原神",
+      "region": "国际服",
+      "score": 10,
+      "source": "hoyo-codes(国际服)",
+      "url": "https://hoyo-codes.seria.moe"
+    },
+    "THEWORLDSH": {
+      "first_seen": 1796461065,
+      "game": "原神",
+      "region": "国际服",
+      "score": 4,
+      "source": "米游社搜索(兑换码)",
+      "url": "https://www.miyoushe.com/ys/article/79997300"
+    },
+    "THEWORLDSHELOVES": {
+      "first_seen": 1796461065,
+      "game": "原神",
+      "region": "国际服",
+      "score": 4,
+      "source": "米游社搜索(兑换码)",
+      "url": "https://www.miyoushe.com/ys/article/80001567"
     },
     "VESNA0923": {
       "first_seen": 1789367651,
@@ -703,9 +759,6 @@
   },
   "last_heartbeat": 1796421510,
   "push_slots": {
-    "2026-11-27": [
-      "09:00"
-    ],
     "2026-11-28": [
       "09:00"
     ],
@@ -714,13 +767,16 @@
     ],
     "2026-12-04": [
       "09:00"
+    ],
+    "2026-12-05": [
+      "09:00"
     ]
   },
   "sign_reminders": {
     "3jbyw7p8": "2026-10-30",
     "3xvbtdni": "2026-11-29",
     "mirb9xah": "2026-11-07",
-    "rcimt6ng": "2026-12-04",
+    "rcimt6ng": "2026-12-05",
     "riuf6rc3": "2026-09-18",
     "rk0lavd9": "2026-10-07",
     "tp2bliv3": "2026-10-14",
