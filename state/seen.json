@@ -20,9 +20,25 @@
     "taptap-app-fe8e4c893d5fde8e": 1794382989
   },
   "codes": {
+    "2026HYFXOXO": {
+      "first_seen": 1797058947,
+      "game": "崩坏：星穹铁道",
+      "region": "国际服",
+      "score": 10,
+      "source": "hoyo-codes(国际服)",
+      "url": "https://hoyo-codes.seria.moe"
+    },
     "2BJ64QRZ7RT8": {
       "first_seen": 1789367651,
       "game": "原神",
+      "region": "国际服",
+      "score": 10,
+      "source": "hoyo-codes(国际服)",
+      "url": "https://hoyo-codes.seria.moe"
+    },
+    "4A5DU8BBHXT3": {
+      "first_seen": 1797058947,
+      "game": "崩坏：星穹铁道",
       "region": "国际服",
       "score": 10,
       "source": "hoyo-codes(国际服)",
@@ -52,6 +68,14 @@
       "source": "hoyo-codes(国际服)",
       "url": "https://hoyo-codes.seria.moe"
     },
+    "6WTK4PNELT4C": {
+      "first_seen": 1797058947,
+      "game": "崩坏：星穹铁道",
+      "region": "国服",
+      "score": 5,
+      "source": "米游社搜索(兑换码)",
+      "url": "https://www.miyoushe.com/ys/article/80183620"
+    },
     "7B4VU9SSYEVT": {
       "first_seen": 1796349502,
       "game": "崩坏：星穹铁道",
@@ -60,6 +84,14 @@
       "source": "hoyo-codes(国际服)",
       "url": "https://hoyo-codes.seria.moe"
     },
+    "7EBJM6NXLB28": {
+      "first_seen": 1797058947,
+      "game": "崩坏：星穹铁道",
+      "region": "国服",
+      "score": 5,
+      "source": "米游社搜索(兑换码)",
+      "url": "https://www.miyoushe.com/ys/article/80183620"
+    },
     "7S4AD2X35NE3": {
       "first_seen": 1789906335,
       "game": "崩坏：星穹铁道",
@@ -67,6 +99,14 @@
       "score": 10,
       "source": "hoyo-codes(国际服)",
       "url": "https://hoyo-codes.seria.moe"
+    },
+    "7SLDDQTSZESF": {
+      "first_seen": 1797058947,
+      "game": "崩坏：星穹铁道",
+      "region": "国际服",
+      "score": 5,
+      "source": "米游社搜索(兑换码)",
+      "url": "https://www.miyoushe.com/ys/article/80183620"
     },
     "AEONAHA": {
       "first_seen": 1794382989,
@@ -228,6 +268,14 @@
       "source": "hoyo-codes(国际服)",
       "url": "https://hoyo-codes.seria.moe"
     },
+    "GS73XIABBB": {
+      "first_seen": 1797058947,
+      "game": "原神",
+      "region": "国际服",
+      "score": 10,
+      "source": "hoyo-codes(国际服)",
+      "url": "https://hoyo-codes.seria.moe"
+    },
     "HB6KUVZP8TDH": {
       "first_seen": 1791182896,
       "game": "未定事件簿",
@@ -259,6 +307,14 @@
       "score": 10,
       "source": "hoyo-codes(国际服)",
       "url": "https://hoyo-codes.seria.moe"
+    },
+    "HT4DV8SBYFTB": {
+      "first_seen": 1797058947,
+      "game": "崩坏：星穹铁道",
+      "region": "国际服",
+      "score": 5,
+      "source": "米游社搜索(兑换码)",
+      "url": "https://www.miyoushe.com/ys/article/80183620"
     },
     "IFYOUAREREADINGTHIS": {
       "first_seen": 1789367651,
@@ -363,6 +419,14 @@
       "score": 10,
       "source": "hoyo-codes(国际服)",
       "url": "https://hoyo-codes.seria.moe"
+    },
+    "MWDX1204": {
+      "first_seen": 1797058947,
+      "game": "",
+      "region": "",
+      "score": 4,
+      "source": "米游社搜索(礼包码)",
+      "url": "https://www.miyoushe.com/ys/article/80167278"
     },
     "NEEI8A8341OW": {
       "first_seen": 1790791612,
@@ -516,6 +580,14 @@
       "source": "hoyo-codes(国际服)",
       "url": "https://hoyo-codes.seria.moe"
     },
+    "REDVELVETFR1": {
+      "first_seen": 1797058947,
+      "game": "崩坏：星穹铁道",
+      "region": "国际服",
+      "score": 10,
+      "source": "hoyo-codes(国际服)",
+      "url": "https://hoyo-codes.seria.moe"
+    },
     "REKVIEM": {
       "first_seen": 1789367651,
       "game": "原神",
@@ -595,6 +667,14 @@
       "score": 4,
       "source": "米游社搜索(兑换码)",
       "url": "https://www.miyoushe.com/ys/article/80001567"
+    },
+    "UWTJ4N7W5SLG": {
+      "first_seen": 1797058947,
+      "game": "崩坏：星穹铁道",
+      "region": "国服",
+      "score": 5,
+      "source": "米游社搜索(兑换码)",
+      "url": "https://www.miyoushe.com/ys/article/80183620"
     },
     "VESNA0923": {
       "first_seen": 1789367651,
@@ -759,9 +839,6 @@
   },
   "last_heartbeat": 1797005943,
   "push_slots": {
-    "2026-12-04": [
-      "09:00"
-    ],
     "2026-12-05": [
       "09:00"
     ],
@@ -778,6 +855,9 @@
       "09:00"
     ],
     "2026-12-10": [
+      "09:00"
+    ],
+    "2026-12-12": [
       "09:00"
     ]
   },
