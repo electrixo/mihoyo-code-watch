@@ -15,6 +15,7 @@
     "taptap-4281": 1792495247,
     "taptap-app-00316734966c4a00": 1791467760,
     "taptap-app-6b9d26604818e6a9": 1793987775,
+    "taptap-app-832e2505e5ade88f": 1797423495,
     "taptap-app-a46e935aefbb1429": 1789367651,
     "taptap-app-c49537952096974d": 1793987775,
     "taptap-app-fe8e4c893d5fde8e": 1794382989
@@ -119,6 +120,14 @@
     "AHABLESSYOU": {
       "first_seen": 1793375235,
       "game": "崩坏：星穹铁道",
+      "region": "国际服",
+      "score": 10,
+      "source": "hoyo-codes(国际服)",
+      "url": "https://hoyo-codes.seria.moe"
+    },
+    "AMONGSNEZHNAYA": {
+      "first_seen": 1797423495,
+      "game": "原神",
       "region": "国际服",
       "score": 10,
       "source": "hoyo-codes(国际服)",
@@ -668,6 +677,14 @@
       "source": "米游社搜索(兑换码)",
       "url": "https://www.miyoushe.com/ys/article/80001567"
     },
+    "TSARITSASCALLTOARMS": {
+      "first_seen": 1797423495,
+      "game": "原神",
+      "region": "国际服",
+      "score": 10,
+      "source": "hoyo-codes(国际服)",
+      "url": "https://hoyo-codes.seria.moe"
+    },
     "UWTJ4N7W5SLG": {
       "first_seen": 1797058947,
       "game": "崩坏：星穹铁道",
@@ -839,9 +856,6 @@
   },
   "last_heartbeat": 1797365741,
   "push_slots": {
-    "2026-12-08": [
-      "09:00"
-    ],
     "2026-12-09": [
       "09:00"
     ],
@@ -850,12 +864,16 @@
     ],
     "2026-12-12": [
       "09:00"
+    ],
+    "2026-12-16": [
+      "09:00"
     ]
   },
   "sign_reminders": {
     "3jbyw7p8": "2026-10-30",
     "3xvbtdni": "2026-11-29",
     "mirb9xah": "2026-11-07",
+    "qttj5bq0": "2026-12-16",
     "rcimt6ng": "2026-12-10",
     "riuf6rc3": "2026-09-18",
     "rk0lavd9": "2026-10-07",
