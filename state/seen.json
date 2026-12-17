@@ -685,6 +685,14 @@
       "source": "hoyo-codes(国际服)",
       "url": "https://hoyo-codes.seria.moe"
     },
+    "ULBBS93Q1I7R": {
+      "first_seen": 1797491446,
+      "game": "原神",
+      "region": "国际服",
+      "score": 10,
+      "source": "hoyo-codes(国际服)",
+      "url": "https://hoyo-codes.seria.moe"
+    },
     "UWTJ4N7W5SLG": {
       "first_seen": 1797058947,
       "game": "崩坏：星穹铁道",
@@ -856,9 +864,6 @@
   },
   "last_heartbeat": 1797459014,
   "push_slots": {
-    "2026-12-09": [
-      "09:00"
-    ],
     "2026-12-10": [
       "09:00"
     ],
@@ -867,13 +872,16 @@
     ],
     "2026-12-16": [
       "09:00"
+    ],
+    "2026-12-17": [
+      "09:00"
     ]
   },
   "sign_reminders": {
     "3jbyw7p8": "2026-10-30",
     "3xvbtdni": "2026-11-29",
     "mirb9xah": "2026-11-07",
-    "qttj5bq0": "2026-12-16",
+    "qttj5bq0": "2026-12-17",
     "rcimt6ng": "2026-12-10",
     "riuf6rc3": "2026-09-18",
     "rk0lavd9": "2026-10-07",
